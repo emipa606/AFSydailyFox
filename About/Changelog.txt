@@ -1,5 +1,11 @@
 # Changelog for AFSydailyFox
 
+1.7.2 - Fix for autotranslations selecting chinese for unknown languages
+
+
+1.7.1 - Corrected erroneous automatic translations and reviewed available historical translations
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 
