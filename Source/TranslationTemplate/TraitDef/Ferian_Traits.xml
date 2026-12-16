@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: <color=#fbef97>神秘力量</color> -->
-  <Miraculous.degreeDatas.colorfbef97color.label>&lt;color=#fbef97>神秘力量&lt;/color></Miraculous.degreeDatas.colorfbef97color.label>
-  <!-- EN: <color=#fbef97>【斯黛莉水晶联络】</color> -->
-  <Miraculous.degreeDatas.colorfbef97color.description>&lt;color=#fbef97>【斯黛莉水晶联络】&lt;/color></Miraculous.degreeDatas.colorfbef97color.description>
+  <!-- EN: <color=#fbef97>Mysterious power</color> -->
+  <Miraculous.degreeDatas.colorfbef97Mysterious_powercolor.label>&lt;color=#fbef97>Mysterious power&lt;/color></Miraculous.degreeDatas.colorfbef97Mysterious_powercolor.label>
+  <!-- EN: <color=#fbef97>[Stellia Crystal Contact]</color> -->
+  <Miraculous.degreeDatas.colorfbef97Mysterious_powercolor.description>&lt;color=#fbef97>[Stellia Crystal Contact]&lt;/color></Miraculous.degreeDatas.colorfbef97Mysterious_powercolor.description>
 </LanguageData>

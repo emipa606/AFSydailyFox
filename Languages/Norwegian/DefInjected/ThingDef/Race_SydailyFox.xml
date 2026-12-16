@@ -20,10 +20,15 @@ Du kjenner en anelse kulde... prøver å berøre den...
   
 Det blir kaldere og kaldere...</SydailyFox.description>
   <!-- EN: <color=#b487ff>晶牙</color> -->
-  <SydailyFox.tools.colorb487ffcolor.label>&lt;color=</SydailyFox.tools.colorb487ffcolor.label>
   <!-- EN: 左爪 -->
-  <SydailyFox.tools.1.label>Venstre klo</SydailyFox.tools.1.label>
   <!-- EN: 右爪 -->
-  <SydailyFox.tools.2.label>Høyre klo</SydailyFox.tools.2.label>
   <SydailyFox.verbs.TrytoMakeSydailyFoxWarningEffect.label>&lt;color=</SydailyFox.verbs.TrytoMakeSydailyFoxWarningEffect.label>
+  <!-- EN: <color=#b487ff>SydailyFox</color> -->
+  <!-- EN: Strange particles penetrate through the wall.\n	\nA mysterious purple glow is shining through the dark.\n	\n\nIt looks like a fat RedFox, but unusually docile.\n	\n（Even more obedient than some of our members.）\n	\n\nClearly visible on each side of Fox's cheek is a purple crystal...\n	\nYou feel a little cold... And you try to touch it...\n	\nIt's getting colder... and colder...... -->
+  <!-- EN: <color=#b487ff>Crystal tooth</color> -->
+  <SydailyFox.tools.colorb487ffCrystal_toothcolor.label>&lt;color=</SydailyFox.tools.colorb487ffCrystal_toothcolor.label>
+  <!-- EN: Left paw -->
+  <SydailyFox.tools.Left_paw.label>Venstre pote</SydailyFox.tools.Left_paw.label>
+  <!-- EN: Right paw -->
+  <SydailyFox.tools.Right_paw.label>Høyre pote</SydailyFox.tools.Right_paw.label>
 </LanguageData>

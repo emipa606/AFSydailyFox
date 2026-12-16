@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 一瓶毛 -->
-  <Leather_Ferian.label>一瓶毛</Leather_Ferian.label>
-  <!-- EN: 这是一瓶松散的可爱毛发！\n	\n脱离主人的狐毛会变得特别脆弱，很难保存，也无法做成衣物。\n	\n不过拿小罐子收集起来的话会是一样超级棒的装饰品！ -->
-  <Leather_Ferian.description>这是一瓶松散的可爱毛发！
+  <!-- EN: A bottle of wool -->
+  <Leather_Ferian.label>A bottle of wool</Leather_Ferian.label>
+  <!-- EN: OwO ! It's a bottle of lovely loose fox wool!!!\n	\nThe Fox's fur becomes particularly brittle when removed from its owner, making it difficult to preserve and make into clothing.\n	\nBut a small jar-fur can make a great addition to a collection! -->
+  <Leather_Ferian.description>OwO ! It's a bottle of lovely loose fox wool!!!
 	
-脱离主人的狐毛会变得特别脆弱，很难保存，也无法做成衣物。
+The Fox's fur becomes particularly brittle when removed from its owner, making it difficult to preserve and make into clothing.
 	
-不过拿小罐子收集起来的话会是一样超级棒的装饰品！</Leather_Ferian.description>
+But a small jar-fur can make a great addition to a collection!</Leather_Ferian.description>
 </LanguageData>

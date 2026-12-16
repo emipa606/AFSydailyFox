@@ -3,9 +3,9 @@
   <!-- Left -->
   <HediffDef>
     <defName>SydailyIn</defName>
-    <label>斯黛莉网络</label>
-    <description>斯黛莉的根系已经遍布狐狸的全身，
-		\n\n她联络着两枚斯黛莉水晶，以独特的方式保护主人。</description>
+    <label>Sydaily Network</label>
+    <description>Sydaily's roots have spread all over the fox,
+		\n\nShe's in contact with the two Sydaily Crystals, protect her owner in a unique way.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(0.98, 0.93, 0.59)</defaultLabelColor>
     <isBad>false</isBad>

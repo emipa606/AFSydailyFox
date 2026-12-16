@@ -5,8 +5,8 @@
     <workerClass>SydailyFox_Settingpack.ThoughtWorker_Lansy_Statue</workerClass>
     <stages>
       <li>
-        <label>伟大的狐狸！</label>
-        <description>我们立下这座雕像，从此决心不变！</description>
+        <label>The Great Fox</label>
+        <description>We build this statue, and our Determination will never change!</description>
         <baseMoodEffect>5</baseMoodEffect>
       </li>
     </stages>

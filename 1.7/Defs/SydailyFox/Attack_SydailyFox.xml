@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="AF_NaturalBuildingBase">
     <defName>Attack_SydailyFox</defName>
-    <label>&lt;color=#b487ff>斯黛莉晶雷&lt;/color></label>
-    <description>你个肮脏的黑客！</description>
+    <label>&lt;color=#b487ff>Sydaily Crystal Bomb&lt;/color></label>
+    <description>YOU DIRTY HACKER!</description>
     <thingClass>Building</thingClass>
     <size>(1,1)</size>
     <minifiedDef />
@@ -185,9 +185,9 @@
   <ThingDef ParentName="AF_NaturalBuildingBase">
     <defName>Attack_SydailyFox_description</defName>
     <label>【&lt;color=#b487ff>Attack&lt;/color>】</label>
-    <description>斯黛莉晶狐可以在【非密闭空间】内召唤某种能量体来保护自己。
-	\n若存在其他生物指引，其范围可以覆盖至世界上每一个角落。
-	\n\n现在一起数：
+    <description>SydailyFox can summon an Energy Bomb to defend itself in an【Open Environment】.
+	\nIf someone trained and mentored SydailyFox, the "Attack" could cover All over the world.
+	\n\nNow We Count:
 	\n-1,
 	\n---2,
 	\n-----3.</description>

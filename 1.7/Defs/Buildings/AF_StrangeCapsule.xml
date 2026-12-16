@@ -2,9 +2,9 @@
 <Defs>
   <ThingDef ParentName="AF_NaturalBuildingBase">
     <defName>AF_StrangeCapsule</defName>
-    <label>胶囊舱</label>
-    <description>一枚胶囊舱，倒计时42秒。
-				\n\n【请立即调低音量！】</description>
+    <label>The Capsule</label>
+    <description>A capsule, TIme-minus 42 seconds.
+				\n\n【PLZ Turn the Volume Down in 42 seconds】</description>
     <size>(3,3)</size>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>

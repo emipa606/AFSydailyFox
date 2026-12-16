@@ -5,4 +5,5 @@
   <AF_theFurLight_Normal.label>-</AF_theFurLight_Normal.label>
   <!-- EN: 一盏很普通的灯具。可以用来加热空间，需要频繁地添加燃料。 -->
   <AF_theFurLight_Normal.description>아주 평범한 조명 기구입니다. 공간을 데우는 데 사용할 수 있으며, 연료를 자주 보충해야 합니다.</AF_theFurLight_Normal.description>
+  <!-- EN: A ordinary lamp. Can Be used to heat a space, requiring frequent fuel additions. -->
 </LanguageData>

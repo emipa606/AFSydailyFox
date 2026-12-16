@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <FAN_Statue.label>巨大的雕像台</FAN_Statue.label>
   <FAN_Statue.description>被黑布包裹的钢筋框架，用于建造巨型雕像。</FAN_Statue.description>
@@ -12,4 +12,7 @@
   <!-- EN: 被黑布包裹的钢筋框架，用于建造巨型雕像。 -->
   <!-- EN: Sydaily?Fox? -->
   <!-- EN: 斯黛莉晶狐来自何方，他们的主人又是谁呢？\n		\n需要建造在【巨大的雕像台】内。\n\n\n- -By:AmliFurx\n\n- -2020-10-12 -->
+  <!-- EN: Giant Statue Pedestal -->
+  <!-- EN: A steel framework wrapped in black cloth, used to construct a giant statue. -->
+  <!-- EN: Where do the Stelly Crystal Foxes come from, and who is their master?\n    \nMust be built inside a 【Giant Statue Pedestal】.\n\n\n- -By:AmliFurx\n\n- -October 12, 2020 -->
 </LanguageData>

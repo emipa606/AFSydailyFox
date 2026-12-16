@@ -10,8 +10,8 @@
     </requiredTraits>
     <stages>
       <li>
-        <label>熟悉的感觉</label>
-        <description>那是...</description>
+        <label>A familiar feeling</label>
+        <description>Is that...</description>
         <baseMoodEffect>24</baseMoodEffect>
       </li>
     </stages>
@@ -26,9 +26,9 @@
     </requiredTraits>
     <stages>
       <li>
-        <label>令人作呕的肉块</label>
-        <description>看上去是其他菲狐的杰作呢~
-			\n\n那么那些成功的小可爱们在哪呢？</description>
+        <label>Disgusting Meat</label>
+        <description>It looks like one of some Ferians' handiwork
+			\n\n So where are the successful little cutey~?</description>
         <baseMoodEffect>12</baseMoodEffect>
       </li>
     </stages>

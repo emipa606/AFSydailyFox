@@ -3,7 +3,7 @@
   <DamageDef>
     <defName>SydailyBite</defName>
     <workerClass>DamageWorker_Frostbite</workerClass>
-    <label>斯黛莉割裂</label>
+    <label>Sydaily Bite</label>
     <hasForcefulImpact>false</hasForcefulImpact>
     <makesBlood>true</makesBlood>
     <canInterruptJobs>true</canInterruptJobs>

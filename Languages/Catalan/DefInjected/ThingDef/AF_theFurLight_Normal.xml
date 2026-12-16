@@ -5,4 +5,5 @@
   <AF_theFurLight_Normal.label>-</AF_theFurLight_Normal.label>
   <!-- EN: 一盏很普通的灯具。可以用来加热空间，需要频繁地添加燃料。 -->
   <AF_theFurLight_Normal.description>Una làmpada molt ordinària. Es pot utilitzar per escalfar una habitació, però cal reabastir-la sovint.</AF_theFurLight_Normal.description>
+  <!-- EN: A ordinary lamp. Can Be used to heat a space, requiring frequent fuel additions. -->
 </LanguageData>

@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="AF_SpecialBuildingBase">
     <defName>BambooShootLamp</defName>
-    <label>竹——笋——</label>
-    <description>一颗超级贵的竹笋！！！不准吃！！！</description>
+    <label>BAMBOO!</label>
+    <description>A SUPER-EXPENSIVE BAMBOO SHOOT! ! ! DON'T EAT IT! ! !</description>
     <thingClass>Building</thingClass>
     <techLevel>Neolithic</techLevel>
     <fillPercent>0</fillPercent>

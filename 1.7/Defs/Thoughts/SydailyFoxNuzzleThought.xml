@@ -8,9 +8,9 @@
     <stackedEffectMultiplier>0.42</stackedEffectMultiplier>
     <stages>
       <li>
-        <label>冰冰凉的亲昵</label>
-        <description>那只奇怪的狐狸用它毛茸茸的身子蹭了蹭我，
-						\n那种冰冰凉的感觉真的太赞了~</description>
+        <label>a cold nuzzle</label>
+        <description>The Strange Fox nuzzled me with its furry body,
+						\nIt feels so good~</description>
         <baseMoodEffect>4</baseMoodEffect>
       </li>
     </stages>

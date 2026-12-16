@@ -8,7 +8,7 @@
   <!-- 消耗品 -->
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Goods_xiaohaopin_Y</defName>
-    <label>AF-消耗品</label>
+    <label>AF-Consumables</label>
     <parent>Manufactured</parent>
     <resourceReadoutRoot>true</resourceReadoutRoot>
     <iconPath>SydailyFlower</iconPath>
@@ -16,7 +16,7 @@
   <!-- 收集品 -->
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Goods_shoujipin_Y</defName>
-    <label>AF-收集品</label>
+    <label>AF-Collections</label>
     <parent>Manufactured</parent>
     <resourceReadoutRoot>true</resourceReadoutRoot>
     <iconPath>SydailyFlower</iconPath>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 胶囊舱 -->
-  <AF_StrangeCapsule.label>胶囊舱</AF_StrangeCapsule.label>
-  <!-- EN: 一枚胶囊舱，倒计时42秒。\n				\n\n【请立即调低音量！】 -->
-  <AF_StrangeCapsule.description>一枚胶囊舱，倒计时42秒。
+  <!-- EN: The Capsule -->
+  <AF_StrangeCapsule.label>The Capsule</AF_StrangeCapsule.label>
+  <!-- EN: A capsule, TIme-minus 42 seconds.\n				\n\n【PLZ Turn the Volume Down in 42 seconds】 -->
+  <AF_StrangeCapsule.description>A capsule, TIme-minus 42 seconds.
 				
 
-【请立即调低音量！】</AF_StrangeCapsule.description>
+【PLZ Turn the Volume Down in 42 seconds】</AF_StrangeCapsule.description>
 </LanguageData>

@@ -5,8 +5,8 @@
     <commonality>0.001</commonality>
     <degreeDatas>
       <li>
-        <label>&lt;color=#fbef97>神秘力量&lt;/color></label>
-        <description>&lt;color=#fbef97>【斯黛莉水晶联络】&lt;/color></description>
+        <label>&lt;color=#fbef97>Mysterious power&lt;/color></label>
+        <description>&lt;color=#fbef97>[Stellia Crystal Contact]&lt;/color></description>
         <socialFightChanceFactor>0.55</socialFightChanceFactor>
         <statOffsets>
           <PainShockThreshold>-0.18</PainShockThreshold>

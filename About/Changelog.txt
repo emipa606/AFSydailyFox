@@ -1,5 +1,9 @@
 # Changelog for AFSydailyFox
 
+1.7.4 - Translation reupload
+Used DeepL to update translations for German, ChineseSimplified, French, Catalan, ChineseTraditional, Czech, Danish, Dutch, Estonian, Finnish, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, PortugueseBrazilian, Romanian, Russian, Slovak, Spanish, SpanishLatin, Swedish, Turkish, Ukrainian
+
+
 1.7.3 - Translation update
 Used DeepL to update translations for Catalan, Korean, Norwegian, PortugueseBrazilian, SpanishLatin, Ukrainian
 

@@ -7,7 +7,7 @@
   </ThingCategoryDef>
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Building</defName>
-    <label>建筑</label>
+    <label>Buildings</label>
     <parent>AF_TC_RimFurry</parent>
   </ThingCategoryDef>
   <!-- HEWWO -->
@@ -19,24 +19,24 @@
   <!-- 自然建筑 -->
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Building_ziran</defName>
-    <label>自然</label>
+    <label>Natural</label>
     <parent>AF_TC_RimFurry_Building</parent>
   </ThingCategoryDef>
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Goods</defName>
-    <label>物品</label>
+    <label>Goods</label>
     <parent>AF_TC_RimFurry</parent>
   </ThingCategoryDef>
   <!-- 消耗品 -->
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Goods_xiaohaopin</defName>
-    <label>消耗品</label>
+    <label>Consumables</label>
     <parent>AF_TC_RimFurry_Goods</parent>
   </ThingCategoryDef>
   <!-- 收集品 -->
   <ThingCategoryDef>
     <defName>AF_TC_RimFurry_Goods_shoujipin</defName>
-    <label>收集品</label>
+    <label>Collections</label>
     <parent>AF_TC_RimFurry_Goods</parent>
   </ThingCategoryDef>
 </Defs>

@@ -3,7 +3,7 @@
   <ThingDef ParentName="AF_SpecialBuildingBase">
     <defName>AF_theFurLight_Normal</defName>
     <label>-</label>
-    <description>一盏很普通的灯具。可以用来加热空间，需要频繁地添加燃料。</description>
+    <description>A ordinary lamp. Can Be used to heat a space, requiring frequent fuel additions.</description>
     <thingClass>Building</thingClass>
     <techLevel>Neolithic</techLevel>
     <fillPercent>0</fillPercent>

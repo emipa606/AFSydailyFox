@@ -3,9 +3,9 @@
   <!-- Left -->
   <HediffDef ParentName="SydailyOnCheekBase">
     <defName>SydailyOnCheek_Left</defName>
-    <label>斯黛莉水晶【左】</label>
-    <description>这是斯黛莉晶狐左脸脸颊上的水晶，
-		\n\n摸上去冰冰凉，希望狐狸不会感冒~</description>
+    <label>Sydaily Crystal【left】</label>
+    <description>This is the crystal on the left cheek of SydailyFox,
+		\n\nIt's cold to the touch...Pray the Fox won't catch a cold~</description>
   </HediffDef>
   <HediffGiverSetDef>
     <defName>SydailyFoxHediffSet_SydailyOnCheek_Left</defName>
@@ -24,9 +24,9 @@
   <!-- Right -->
   <HediffDef ParentName="SydailyOnCheekBase">
     <defName>SydailyOnCheek_Right</defName>
-    <label>斯黛莉水晶【右】</label>
-    <description>这是斯黛莉晶狐右脸脸颊上的水晶，
-		\n\n摸上去也是冰冰凉的。</description>
+    <label>Sydaily Crystal【right】</label>
+    <description>This is the crystal on the right cheek of SydailyFox,
+		\n\nAnd cold to the touch.</description>
   </HediffDef>
   <HediffGiverSetDef>
     <defName>SydailyFoxHediffSet_SydailyOnCheek_Right</defName>

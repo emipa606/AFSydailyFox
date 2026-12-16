@@ -2,7 +2,7 @@
 <Defs>
   <IncidentDef>
     <defName>AF_IN_StrangeCapsule</defName>
-    <label>胶囊舱</label>
+    <label>Capsule</label>
     <workerClass>SydailyFox_Settingpack.IncidentWorker_StrangeCapsule</workerClass>
     <category>Misc</category>
     <targetTags>

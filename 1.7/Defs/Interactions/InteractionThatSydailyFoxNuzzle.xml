@@ -2,7 +2,7 @@
 <Defs>
   <InteractionDef>
     <defName>InteractionThatSydailyFoxNuzzle</defName>
-    <label>冰冰凉的亲昵</label>
+    <label>a cold nuzzle</label>
     <workerClass>SydailyFox_Settingpack.InteractionWorker_SydailyFoxNuzzle</workerClass>
     <interactionMote>Mote_Thought</interactionMote>
     <symbol>Interactions/Interaction_SydailyFoxNuzzle</symbol>

@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingDef ParentName="AnimalThingBase">
     <defName>SydailyFox</defName>
     <!-- SydailyFox -->
-    <label>&lt;color=#b487ff>斯黛莉晶狐&lt;/color></label>
-    <description>奇怪的微粒穿透了墙壁，
-	\n夜色之下，那神秘的紫色光芒是多么的美丽。
-	\n\n它看起来像是一只吃胖了的赤狐，却又异常的温顺。
-	\n（甚至比我们的一些成员还要听话。）
-	\n\n可以清楚地看见狐狸脸颊两侧各镶嵌着一枚紫色的水晶...
-	\n你感觉到一丝寒冷...试图去触碰它...
-	\n越来越冷，越来越冷...</description>
+    <label>&lt;color=#b487ff>SydailyFox&lt;/color></label>
+    <description>Strange particles penetrate through the wall.
+	\nA mysterious purple glow is shining through the dark.
+	\n\nIt looks like a fat RedFox, but unusually docile.
+	\n（Even more obedient than some of our members.）
+	\n\nClearly visible on each side of Fox's cheek is a purple crystal...
+	\nYou feel a little cold... And you try to touch it...
+	\nIt's getting colder... and colder......</description>
     <descriptionHyperlinks>
       <ThingDef>Attack_SydailyFox_description</ThingDef>
     </descriptionHyperlinks>
@@ -47,7 +47,7 @@
     <!-- Tools -->
     <tools>
       <li>
-        <label>&lt;color=#b487ff>晶牙&lt;/color></label>
+        <label>&lt;color=#b487ff>Crystal tooth&lt;/color></label>
         <!-- left claw -->
         <capacities>
           <li>Bite</li>
@@ -72,7 +72,7 @@
         </extraMeleeDamages>
       </li>
       <li>
-        <label>左爪</label>
+        <label>Left paw</label>
         <!-- left claw -->
         <capacities>
           <li>Cut</li>
@@ -88,7 +88,7 @@
         </extraMeleeDamages>
       </li>
       <li>
-        <label>右爪</label>
+        <label>Right paw</label>
         <!-- Right claw -->
         <capacities>
           <li>Cut</li>
